@@ -8,7 +8,7 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "start": "expo start",
+    "start": "node init && expo start",
     "test": "jest",
     "postinstall": "expo-yarn-workspaces postinstall"
   },
