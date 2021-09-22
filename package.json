@@ -1,5 +1,5 @@
 {
-  "description": "The universal React Native animation library, powered by Reanimated 2. 🦉",
+  "description": "The universal React Native animation library, powered by Reanimated 2. \ud83e\udd89",
   "private": true,
   "workspaces": {
     "packages": [
@@ -20,7 +20,7 @@
     "fix": "eslint --fix \"**/*.{js,ts,tsx}\" && manypkg fix && prettier --write \"**/*.{js,ts,tsx}\"",
     "typescript": "tsc --noEmit --composite false",
     "test": "jest",
-    "build": "lerna run prepare",
+    "build": "node init && lerna run prepare",
     "prerelease": "lerna run clean",
     "release-old": "lerna publish",
     "release": "auto shipit",
@@ -111,7 +111,7 @@
     "labels": [
       {
         "name": "minor",
-        "changelogTitle": "🚀 Enhancement",
+        "changelogTitle": "\ud83d\ude80 Enhancement",
         "description": "Increment the minor version when merged",
         "releaseType": "minor",
         "color": "8000c5",

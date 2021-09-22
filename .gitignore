@@ -6,7 +6,6 @@
 .expo/
 
 # VSCode
-.vscode/
 jsconfig.json
 
 # Xcode
@@ -63,4 +62,4 @@ lib/
 # Expo
 **/web-build
 **/.expo
-.env
+config.bat
